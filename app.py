@@ -1,1 +1,5 @@
-'def greet():\n    print("Hello from main branch!")\n\nif __name__=="__main__":\n    greet()' 
+def greet(name="St. Clair College"):
+    print(f"Hello, {name}! This commit is linked with Jira issue HRJ-1.")
+
+if __name__ == "__main__":
+    greet("Data Analytics Students")
